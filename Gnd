@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>G&D Demo and Debris</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f4;
+      color: #333;
+    }
+    header {
+      background-color: #222;
+      color: #fff;
+      padding: 40px 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5em;
+    }
+    header p {
+      font-size: 1.2em;
+      margin-top: 10px;
+    }
+    section {
+      padding: 40px 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+    .services, .contact, .service-area {
+      margin-bottom: 40px;
+    }
+    h2 {
+      color: #111;
+      border-bottom: 2px solid #ddd;
+      padding-bottom: 10px;
+    }
+    ul {
+      padding-left: 20px;
+    }
+    .call-button {
+      display: inline-block;
+      background-color: #007BFF;
+      color: white;
+      padding: 15px 25px;
+      text-decoration: none;
+      border-radius: 5px;
+      font-size: 1.2em;
+      margin-top: 20px;
+    }
+    .call-button:hover {
+      background-color: #0056b3;
+    }
+    footer {
+      background-color: #222;
+      color: #ccc;
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>G&D Demo and Debris</h1>
+    <p>Residential Demolition & Debris Removal Experts</p>
+  </header>
+
+  <section class="services">
+    <h2>Our Services</h2>
+    <ul>
+      <li>Residential Property Demolition</li>
+      <li>Development Debris & Junk Haul-Off</li>
+      <li>Stump Removal</li>
+      <li>Property Clearing</li>
+    </ul>
+  </section>
+
+  <section class="service-area">
+    <h2>Serving the Upstate of South Carolina</h2>
+    <p>We proudly serve Spartanburg, Gaffney, Boiling Springs, Union, and surrounding areas.</p>
+  </section>
+
+  <section class="contact">
+    <h2>Get in Touch</h2>
+    <p>Have a project in mind? We're ready to help. Call us today for a free estimate.</p>
+    <a class="call-button" href="tel:8646123702">📞 Call Now: (864) 612-3702</a>
+  </section>
+
+  <footer>
+    &copy; 2025 G&D Demo and Debris. All rights reserved.
+  </footer>
+
+</body>
+</html>
